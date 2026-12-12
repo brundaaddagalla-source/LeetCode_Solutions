@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 121 | 32 | 77 | 12 |
+| 122 | 32 | 78 | 12 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 9 days | 40 |
+| 1 days | 9 days | 41 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-12 | 2 |
 | 2026-08-14 | 1 |
 | 2026-08-17 | 2 |
 | 2026-08-18 | 8 |
@@ -27,27 +26,28 @@
 | 2026-10-07 | 1 |
 | 2026-10-09 | 2 |
 | 2026-10-13 | 1 |
+| 2026-12-12 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 63 | 52% |
+| Array | 64 | 52% |
 | String | 39 | 32% |
 | Hash Table | 35 | 29% |
-| Sorting | 28 | 23% |
-| Greedy | 21 | 17% |
-| Math | 21 | 17% |
+| Sorting | 29 | 24% |
+| Greedy | 22 | 18% |
+| Math | 22 | 18% |
 | Counting | 18 | 15% |
 | Two Pointers | 18 | 15% |
-| Stack | 14 | 12% |
+| Stack | 14 | 11% |
 | Bit Manipulation | 11 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 58 |
+| [Array](Topics/array/) | 59 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Search](Topics/binary-search/) | 4 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -69,12 +69,12 @@
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Game Theory](Topics/game-theory/) | 5 |
 | [Graph Theory](Topics/graph/) | 1 |
-| [Greedy](Topics/greedy/) | 19 |
+| [Greedy](Topics/greedy/) | 20 |
 | [Hash Table](Topics/hash-table/) | 34 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Linked List](Topics/linked-list/) | 10 |
-| [Math](Topics/math/) | 23 |
+| [Math](Topics/math/) | 24 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
@@ -90,7 +90,7 @@
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 23 |
+| [Sorting](Topics/sorting/) | 24 |
 | [Stack](Topics/stack/) | 13 |
 | [String](Topics/string/) | 32 |
 | [Tree](Topics/tree/) | 2 |
