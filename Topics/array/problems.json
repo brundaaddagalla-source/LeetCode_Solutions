@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T14:51:12.038Z",
+  "updatedAt": "2026-12-12T05:00:46.416Z",
   "problems": [
     {
       "frontendId": "14",
@@ -1164,6 +1164,26 @@
           "path": "3731-find-missing-elements/3731-find-missing-elements.py",
           "sha": "b169c1e52186c75d14a01f80dd650a976ea4ec1d",
           "lastSyncedAt": "2026-08-04T05:44:58.870Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3732",
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "problemName": "3732-maximum-product-of-three-elements-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+      "folderPath": "3732-maximum-product-of-three-elements-after-one-replacement/",
+      "readmePath": "3732-maximum-product-of-three-elements-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3732-maximum-product-of-three-elements-after-one-replacement.py",
+          "path": "3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.py",
+          "sha": "fd4118b463452a6e4ed897ebb4cb309714ad78ce",
+          "lastSyncedAt": "2026-12-12T05:00:46.416Z"
         }
       ]
     }
