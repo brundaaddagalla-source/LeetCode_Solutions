@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T05:00:46.416Z",
+  "updatedAt": "2026-12-12T05:22:21.220Z",
   "problems": [
     {
       "frontendId": "14",
@@ -544,6 +544,26 @@
           "path": "0692-top-k-frequent-words/0692-top-k-frequent-words.py",
           "sha": "0ad7eb72d78d6b9ba0367b5f1db80e0518a60b5b",
           "lastSyncedAt": "2026-10-06T05:49:25.115Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "0704-binary-search/",
+      "readmePath": "0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0704-binary-search.py",
+          "path": "0704-binary-search/0704-binary-search.py",
+          "sha": "d72bb6c38d86777cc6363d39c39ac6c4d2b3e7d0",
+          "lastSyncedAt": "2026-12-12T05:22:21.220Z"
         }
       ]
     },
