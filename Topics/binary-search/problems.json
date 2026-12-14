@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-14T05:01:49.621Z",
+  "updatedAt": "2026-12-14T05:18:52.557Z",
   "problems": [
     {
       "frontendId": "167",
@@ -64,6 +64,26 @@
           "path": "0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.py",
           "sha": "1c5f1a7ee8f2ccc4e5a24bda651fd99e54ce5c61",
           "lastSyncedAt": "2026-12-14T05:01:49.621Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "275",
+      "title": "H-Index II",
+      "slug": "h-index-ii",
+      "problemName": "0275-h-index-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/h-index-ii/",
+      "folderPath": "0275-h-index-ii/",
+      "readmePath": "0275-h-index-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0275-h-index-ii.py",
+          "path": "0275-h-index-ii/0275-h-index-ii.py",
+          "sha": "c50a27dc5d6ab6a2c029774032bf46c7d1c35626",
+          "lastSyncedAt": "2026-12-14T05:18:52.557Z"
         }
       ]
     },
