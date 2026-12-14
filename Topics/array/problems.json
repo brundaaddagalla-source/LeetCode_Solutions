@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T05:22:21.220Z",
+  "updatedAt": "2026-12-14T05:01:49.621Z",
   "problems": [
     {
       "frontendId": "14",
@@ -284,6 +284,26 @@
           "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.py",
           "sha": "8bffa8603f779dcf072b40d7dd2c2aae7fad33c5",
           "lastSyncedAt": "2026-06-18T18:10:41.619Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "240",
+      "title": "Search a 2D Matrix II",
+      "slug": "search-a-2d-matrix-ii",
+      "problemName": "0240-search-a-2d-matrix-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+      "folderPath": "0240-search-a-2d-matrix-ii/",
+      "readmePath": "0240-search-a-2d-matrix-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0240-search-a-2d-matrix-ii.py",
+          "path": "0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.py",
+          "sha": "1c5f1a7ee8f2ccc4e5a24bda651fd99e54ce5c61",
+          "lastSyncedAt": "2026-12-14T05:01:49.621Z"
         }
       ]
     },
