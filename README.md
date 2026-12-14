@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 124 | 34 | 78 | 12 |
+| 125 | 34 | 79 | 12 |
 
 ## Activity
 
@@ -26,20 +26,20 @@
 | 2026-10-09 | 2 |
 | 2026-10-13 | 1 |
 | 2026-12-12 | 2 |
-| 2026-12-14 | 1 |
+| 2026-12-14 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 65 | 52% |
+| Array | 66 | 53% |
 | String | 40 | 32% |
 | Hash Table | 35 | 28% |
 | Sorting | 29 | 23% |
 | Greedy | 22 | 18% |
 | Math | 22 | 18% |
-| Counting | 18 | 15% |
-| Two Pointers | 18 | 15% |
+| Counting | 18 | 14% |
+| Two Pointers | 18 | 14% |
 | Stack | 14 | 11% |
 | Bit Manipulation | 11 | 9% |
 
@@ -47,9 +47,9 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 60 |
+| [Array](Topics/array/) | 61 |
 | [Backtracking](Topics/backtracking/) | 6 |
-| [Binary Search](Topics/binary-search/) | 5 |
+| [Binary Search](Topics/binary-search/) | 6 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 6 |
@@ -62,7 +62,7 @@
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Design](Topics/design/) | 3 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 8 |
 | [Enumeration](Topics/enumeration/) | 1 |
@@ -75,7 +75,7 @@
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Linked List](Topics/linked-list/) | 10 |
 | [Math](Topics/math/) | 24 |
-| [Matrix](Topics/matrix/) | 2 |
+| [Matrix](Topics/matrix/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
 | [Minimax](Topics/minimax-algorithm/) | 2 |
