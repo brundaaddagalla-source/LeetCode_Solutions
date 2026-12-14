@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T05:01:49.621Z",
+  "updatedAt": "2026-12-14T05:18:52.557Z",
   "problems": [
     {
       "frontendId": "14",
@@ -324,6 +324,26 @@
           "path": "0260-single-number-iii/0260-single-number-iii.py",
           "sha": "639376ba1118a6b397219fc59e4bae7106d071a7",
           "lastSyncedAt": "2026-07-20T05:05:51.156Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "275",
+      "title": "H-Index II",
+      "slug": "h-index-ii",
+      "problemName": "0275-h-index-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/h-index-ii/",
+      "folderPath": "0275-h-index-ii/",
+      "readmePath": "0275-h-index-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0275-h-index-ii.py",
+          "path": "0275-h-index-ii/0275-h-index-ii.py",
+          "sha": "c50a27dc5d6ab6a2c029774032bf46c7d1c35626",
+          "lastSyncedAt": "2026-12-14T05:18:52.557Z"
         }
       ]
     },
