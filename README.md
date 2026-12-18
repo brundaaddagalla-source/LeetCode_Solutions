@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 126 | 34 | 80 | 12 |
+| 127 | 35 | 80 | 12 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 9 days | 42 |
+| 1 days | 9 days | 43 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-17 | 2 |
 | 2026-08-18 | 8 |
 | 2026-08-19 | 2 |
 | 2026-08-20 | 1 |
@@ -27,13 +26,14 @@
 | 2026-10-13 | 1 |
 | 2026-12-12 | 2 |
 | 2026-12-14 | 3 |
+| 2026-12-18 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 67 | 53% |
-| String | 40 | 32% |
+| Array | 68 | 54% |
+| String | 40 | 31% |
 | Hash Table | 35 | 28% |
 | Sorting | 29 | 23% |
 | Greedy | 22 | 17% |
@@ -47,9 +47,9 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 62 |
+| [Array](Topics/array/) | 63 |
 | [Backtracking](Topics/backtracking/) | 6 |
-| [Binary Search](Topics/binary-search/) | 7 |
+| [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 6 |
