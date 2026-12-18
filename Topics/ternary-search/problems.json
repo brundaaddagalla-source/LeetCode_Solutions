@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "ternary-search",
+    "name": "Ternary Search",
+    "tagId": "79567"
+  },
+  "updatedAt": "2026-12-18T06:05:47.204Z",
+  "problems": [
+    {
+      "frontendId": "852",
+      "title": "Peak Index in a Mountain Array",
+      "slug": "peak-index-in-a-mountain-array",
+      "problemName": "0852-peak-index-in-a-mountain-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/peak-index-in-a-mountain-array/",
+      "folderPath": "0852-peak-index-in-a-mountain-array/",
+      "readmePath": "0852-peak-index-in-a-mountain-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0852-peak-index-in-a-mountain-array.py",
+          "path": "0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.py",
+          "sha": "6e74cb3cba175ca4fce65f7f77cfbfc74a7af545",
+          "lastSyncedAt": "2026-12-18T06:05:47.204Z"
+        }
+      ]
+    }
+  ]
+}
