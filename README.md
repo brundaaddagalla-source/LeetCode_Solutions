@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 127 | 35 | 80 | 12 |
+| 128 | 35 | 81 | 12 |
 
 ## Activity
 
@@ -26,15 +26,15 @@
 | 2026-10-13 | 1 |
 | 2026-12-12 | 2 |
 | 2026-12-14 | 3 |
-| 2026-12-18 | 1 |
+| 2026-12-18 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 68 | 54% |
+| Array | 69 | 54% |
 | String | 40 | 31% |
-| Hash Table | 35 | 28% |
+| Hash Table | 35 | 27% |
 | Sorting | 29 | 23% |
 | Greedy | 22 | 17% |
 | Math | 22 | 17% |
@@ -47,9 +47,9 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 63 |
+| [Array](Topics/array/) | 64 |
 | [Backtracking](Topics/backtracking/) | 6 |
-| [Binary Search](Topics/binary-search/) | 8 |
+| [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 6 |
@@ -93,6 +93,7 @@
 | [Sorting](Topics/sorting/) | 24 |
 | [Stack](Topics/stack/) | 13 |
 | [String](Topics/string/) | 33 |
+| [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 14 |
