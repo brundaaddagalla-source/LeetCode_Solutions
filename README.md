@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 128 | 35 | 81 | 12 |
+| 129 | 35 | 82 | 12 |
 
 ## Activity
 
@@ -26,16 +26,16 @@
 | 2026-10-13 | 1 |
 | 2026-12-12 | 2 |
 | 2026-12-14 | 3 |
-| 2026-12-18 | 2 |
+| 2026-12-18 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 69 | 54% |
+| Array | 70 | 54% |
 | String | 40 | 31% |
 | Hash Table | 35 | 27% |
-| Sorting | 29 | 23% |
+| Sorting | 29 | 22% |
 | Greedy | 22 | 17% |
 | Math | 22 | 17% |
 | Counting | 18 | 14% |
@@ -47,9 +47,9 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 64 |
+| [Array](Topics/array/) | 65 |
 | [Backtracking](Topics/backtracking/) | 6 |
-| [Binary Search](Topics/binary-search/) | 9 |
+| [Binary Search](Topics/binary-search/) | 10 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 6 |
