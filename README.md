@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 130 | 36 | 82 | 12 |
+| 131 | 37 | 82 | 12 |
 
 ## Activity
 
@@ -26,22 +26,22 @@
 | 2026-12-12 | 2 |
 | 2026-12-14 | 3 |
 | 2026-12-18 | 3 |
-| 2026-12-19 | 1 |
+| 2026-12-19 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 70 | 54% |
+| Array | 70 | 53% |
 | String | 40 | 31% |
 | Hash Table | 35 | 27% |
 | Sorting | 29 | 22% |
-| Math | 23 | 18% |
+| Math | 24 | 18% |
 | Greedy | 22 | 17% |
 | Counting | 18 | 14% |
 | Two Pointers | 18 | 14% |
 | Stack | 14 | 11% |
-| Bit Manipulation | 11 | 8% |
+| Binary Search | 11 | 8% |
 
 ## Topics
 
@@ -49,7 +49,7 @@
 | --- | ---: |
 | [Array](Topics/array/) | 65 |
 | [Backtracking](Topics/backtracking/) | 6 |
-| [Binary Search](Topics/binary-search/) | 11 |
+| [Binary Search](Topics/binary-search/) | 12 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 6 |
@@ -74,7 +74,7 @@
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Linked List](Topics/linked-list/) | 10 |
-| [Math](Topics/math/) | 25 |
+| [Math](Topics/math/) | 26 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
