@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 131 | 37 | 82 | 12 |
+| 132 | 37 | 83 | 12 |
 
 ## Activity
 
@@ -26,14 +26,14 @@
 | 2026-12-12 | 2 |
 | 2026-12-14 | 3 |
 | 2026-12-18 | 3 |
-| 2026-12-19 | 2 |
+| 2026-12-19 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 70 | 53% |
-| String | 40 | 31% |
+| Array | 71 | 54% |
+| String | 40 | 30% |
 | Hash Table | 35 | 27% |
 | Sorting | 29 | 22% |
 | Math | 24 | 18% |
@@ -41,15 +41,15 @@
 | Counting | 18 | 14% |
 | Two Pointers | 18 | 14% |
 | Stack | 14 | 11% |
-| Binary Search | 11 | 8% |
+| Binary Search | 12 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 65 |
+| [Array](Topics/array/) | 66 |
 | [Backtracking](Topics/backtracking/) | 6 |
-| [Binary Search](Topics/binary-search/) | 12 |
+| [Binary Search](Topics/binary-search/) | 13 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 6 |
