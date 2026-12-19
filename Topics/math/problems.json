@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-19T04:10:29.109Z",
+  "updatedAt": "2026-12-19T04:36:17.461Z",
   "problems": [
     {
       "frontendId": "69",
@@ -64,6 +64,26 @@
           "path": "0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.py",
           "sha": "16f8118720bc4456a32661780ca3c237d0240102",
           "lastSyncedAt": "2026-07-14T06:42:21.312Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "367",
+      "title": "Valid Perfect Square",
+      "slug": "valid-perfect-square",
+      "problemName": "0367-valid-perfect-square",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-perfect-square/",
+      "folderPath": "0367-valid-perfect-square/",
+      "readmePath": "0367-valid-perfect-square/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0367-valid-perfect-square.py",
+          "path": "0367-valid-perfect-square/0367-valid-perfect-square.py",
+          "sha": "f4c7b5eba0440598b659e4020d69efd5227f9bf0",
+          "lastSyncedAt": "2026-12-19T04:36:17.461Z"
         }
       ]
     },
