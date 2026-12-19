@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 129 | 35 | 82 | 12 |
+| 130 | 36 | 82 | 12 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 9 days | 43 |
+| 2 days | 9 days | 44 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-18 | 8 |
 | 2026-08-19 | 2 |
 | 2026-08-20 | 1 |
 | 2026-08-21 | 1 |
@@ -27,6 +26,7 @@
 | 2026-12-12 | 2 |
 | 2026-12-14 | 3 |
 | 2026-12-18 | 3 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
@@ -36,12 +36,12 @@
 | String | 40 | 31% |
 | Hash Table | 35 | 27% |
 | Sorting | 29 | 22% |
+| Math | 23 | 18% |
 | Greedy | 22 | 17% |
-| Math | 22 | 17% |
 | Counting | 18 | 14% |
 | Two Pointers | 18 | 14% |
 | Stack | 14 | 11% |
-| Bit Manipulation | 11 | 9% |
+| Bit Manipulation | 11 | 8% |
 
 ## Topics
 
@@ -49,7 +49,7 @@
 | --- | ---: |
 | [Array](Topics/array/) | 65 |
 | [Backtracking](Topics/backtracking/) | 6 |
-| [Binary Search](Topics/binary-search/) | 10 |
+| [Binary Search](Topics/binary-search/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 6 |
@@ -74,12 +74,13 @@
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Linked List](Topics/linked-list/) | 10 |
-| [Math](Topics/math/) | 24 |
+| [Math](Topics/math/) | 25 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
 | [Minimax](Topics/minimax-algorithm/) | 2 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 4 |
+| [Newton's Method](Topics/newtons-method/) | 1 |
 | [Nim Game](Topics/nim-game/) | 1 |
 | [Number Theory](Topics/number-theory/) | 2 |
 | [ordered-set](Topics/ordered-set/) | 0 |
