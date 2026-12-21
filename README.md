@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 133 | 37 | 84 | 12 |
+| 134 | 37 | 85 | 12 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 9 days | 44 |
+| 1 days | 9 days | 45 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-19 | 2 |
 | 2026-08-20 | 1 |
 | 2026-08-21 | 1 |
 | 2026-08-24 | 1 |
@@ -27,27 +26,28 @@
 | 2026-12-14 | 3 |
 | 2026-12-18 | 3 |
 | 2026-12-19 | 4 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 72 | 54% |
+| Array | 73 | 54% |
 | String | 40 | 30% |
 | Hash Table | 35 | 26% |
-| Sorting | 29 | 22% |
+| Sorting | 30 | 22% |
 | Math | 24 | 18% |
-| Greedy | 22 | 17% |
-| Counting | 18 | 14% |
-| Two Pointers | 18 | 14% |
-| Stack | 14 | 11% |
+| Greedy | 22 | 16% |
+| Counting | 18 | 13% |
+| Two Pointers | 18 | 13% |
+| Stack | 14 | 10% |
 | Binary Search | 13 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 67 |
+| [Array](Topics/array/) | 68 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Search](Topics/binary-search/) | 14 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -55,14 +55,14 @@
 | [Bracket Sequences](Topics/bracket-sequences/) | 6 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 3 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
-| [Bucket Sort](Topics/bucket-sort/) | 2 |
+| [Bucket Sort](Topics/bucket-sort/) | 3 |
 | [Combinatorics](Topics/combinatorics/) | 2 |
 | [Counting](Topics/counting/) | 17 |
-| [Counting Sort](Topics/counting-sort/) | 2 |
+| [Counting Sort](Topics/counting-sort/) | 3 |
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Design](Topics/design/) | 3 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 8 |
 | [Enumeration](Topics/enumeration/) | 1 |
@@ -72,12 +72,12 @@
 | [Greedy](Topics/greedy/) | 20 |
 | [Hash Table](Topics/hash-table/) | 34 |
 | [Heap](Topics/heap/) | 0 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Linked List](Topics/linked-list/) | 10 |
 | [Math](Topics/math/) | 26 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
-| [Merge Sort](Topics/merge-sort/) | 2 |
+| [Merge Sort](Topics/merge-sort/) | 3 |
 | [Minimax](Topics/minimax-algorithm/) | 2 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 4 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
@@ -87,11 +87,12 @@
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 8 |
 | [Quicksort](Topics/quicksort/) | 1 |
+| [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 24 |
+| [Sorting](Topics/sorting/) | 25 |
 | [Stack](Topics/stack/) | 13 |
 | [String](Topics/string/) | 33 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
