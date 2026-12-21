@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 136 | 39 | 85 | 12 |
+| 137 | 40 | 85 | 12 |
 
 ## Activity
 
@@ -26,19 +26,19 @@
 | 2026-12-14 | 3 |
 | 2026-12-18 | 3 |
 | 2026-12-19 | 4 |
-| 2026-12-21 | 3 |
+| 2026-12-21 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 74 | 54% |
+| Array | 75 | 55% |
 | String | 41 | 30% |
 | Hash Table | 37 | 27% |
-| Sorting | 32 | 24% |
+| Sorting | 33 | 24% |
 | Math | 24 | 18% |
-| Greedy | 22 | 16% |
-| Two Pointers | 19 | 14% |
+| Greedy | 23 | 17% |
+| Two Pointers | 20 | 15% |
 | Counting | 18 | 13% |
 | Binary Search | 14 | 10% |
 | Stack | 14 | 10% |
@@ -47,7 +47,7 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 69 |
+| [Array](Topics/array/) | 70 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Search](Topics/binary-search/) | 15 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -69,7 +69,7 @@
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Game Theory](Topics/game-theory/) | 5 |
 | [Graph Theory](Topics/graph/) | 1 |
-| [Greedy](Topics/greedy/) | 20 |
+| [Greedy](Topics/greedy/) | 21 |
 | [Hash Table](Topics/hash-table/) | 36 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
@@ -86,18 +86,18 @@
 | [ordered-set](Topics/ordered-set/) | 0 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 8 |
-| [Quicksort](Topics/quicksort/) | 1 |
+| [Quicksort](Topics/quicksort/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 27 |
+| [Sorting](Topics/sorting/) | 28 |
 | [Stack](Topics/stack/) | 13 |
 | [String](Topics/string/) | 34 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 15 |
+| [Two Pointers](Topics/two-pointers/) | 16 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 2 |
 <!---LeetHub Summary End-->
