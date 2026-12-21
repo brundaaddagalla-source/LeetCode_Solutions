@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:54:20.675Z",
+  "updatedAt": "2026-12-21T05:58:04.458Z",
   "problems": [
     {
       "frontendId": "14",
@@ -1144,6 +1144,26 @@
           "path": "1563-stone-game-v/1563-stone-game-v.py",
           "sha": "2ccf20dedf808b27358baff6ccb6504114e9bc83",
           "lastSyncedAt": "2026-08-17T02:58:23.025Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1636",
+      "title": "Sort Array by Increasing Frequency",
+      "slug": "sort-array-by-increasing-frequency",
+      "problemName": "1636-sort-array-by-increasing-frequency",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-increasing-frequency/",
+      "folderPath": "1636-sort-array-by-increasing-frequency/",
+      "readmePath": "1636-sort-array-by-increasing-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1636-sort-array-by-increasing-frequency.py",
+          "path": "1636-sort-array-by-increasing-frequency/1636-sort-array-by-increasing-frequency.py",
+          "sha": "0e12edfe690ec7f2f25372b1a3be7e5377fa4b42",
+          "lastSyncedAt": "2026-12-21T05:58:04.458Z"
         }
       ]
     },
