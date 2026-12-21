@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-21T05:30:11.744Z",
+  "updatedAt": "2026-12-21T05:46:26.167Z",
   "problems": [
     {
       "frontendId": "26",
@@ -204,6 +204,26 @@
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.py",
           "sha": "c16579241860463a37bc2f8b5378a94c9dbd5eaf",
           "lastSyncedAt": "2026-12-21T05:30:11.744Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "0455-assign-cookies/",
+      "readmePath": "0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0455-assign-cookies.py",
+          "path": "0455-assign-cookies/0455-assign-cookies.py",
+          "sha": "6da966dcd8375af64fe78c5793caf395d4e29842",
+          "lastSyncedAt": "2026-12-21T05:46:26.167Z"
         }
       ]
     },
