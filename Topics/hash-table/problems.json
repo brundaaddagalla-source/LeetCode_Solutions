@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T05:30:11.744Z",
+  "updatedAt": "2026-12-21T05:58:04.458Z",
   "problems": [
     {
       "frontendId": "138",
@@ -524,6 +524,26 @@
           "path": "1386-cinema-seat-allocation/1386-cinema-seat-allocation.py",
           "sha": "6c5bce59c6b458a860572cc0a14de74bdf0ae45d",
           "lastSyncedAt": "2026-08-19T14:05:24.351Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1636",
+      "title": "Sort Array by Increasing Frequency",
+      "slug": "sort-array-by-increasing-frequency",
+      "problemName": "1636-sort-array-by-increasing-frequency",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-increasing-frequency/",
+      "folderPath": "1636-sort-array-by-increasing-frequency/",
+      "readmePath": "1636-sort-array-by-increasing-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1636-sort-array-by-increasing-frequency.py",
+          "path": "1636-sort-array-by-increasing-frequency/1636-sort-array-by-increasing-frequency.py",
+          "sha": "0e12edfe690ec7f2f25372b1a3be7e5377fa4b42",
+          "lastSyncedAt": "2026-12-21T05:58:04.458Z"
         }
       ]
     },
