@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 137 | 40 | 85 | 12 |
+| 138 | 41 | 85 | 12 |
 
 ## Activity
 
@@ -26,19 +26,19 @@
 | 2026-12-14 | 3 |
 | 2026-12-18 | 3 |
 | 2026-12-19 | 4 |
-| 2026-12-21 | 4 |
+| 2026-12-21 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 75 | 55% |
+| Array | 76 | 55% |
 | String | 41 | 30% |
 | Hash Table | 37 | 27% |
-| Sorting | 33 | 24% |
-| Math | 24 | 18% |
-| Greedy | 23 | 17% |
-| Two Pointers | 20 | 15% |
+| Sorting | 34 | 25% |
+| Greedy | 24 | 17% |
+| Math | 24 | 17% |
+| Two Pointers | 20 | 14% |
 | Counting | 18 | 13% |
 | Binary Search | 14 | 10% |
 | Stack | 14 | 10% |
@@ -47,7 +47,7 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 70 |
+| [Array](Topics/array/) | 71 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Search](Topics/binary-search/) | 15 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -58,7 +58,7 @@
 | [Bucket Sort](Topics/bucket-sort/) | 3 |
 | [Combinatorics](Topics/combinatorics/) | 2 |
 | [Counting](Topics/counting/) | 17 |
-| [Counting Sort](Topics/counting-sort/) | 3 |
+| [Counting Sort](Topics/counting-sort/) | 4 |
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Design](Topics/design/) | 3 |
@@ -69,7 +69,7 @@
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Game Theory](Topics/game-theory/) | 5 |
 | [Graph Theory](Topics/graph/) | 1 |
-| [Greedy](Topics/greedy/) | 21 |
+| [Greedy](Topics/greedy/) | 22 |
 | [Hash Table](Topics/hash-table/) | 36 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
@@ -92,7 +92,7 @@
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 28 |
+| [Sorting](Topics/sorting/) | 29 |
 | [Stack](Topics/stack/) | 13 |
 | [String](Topics/string/) | 34 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
