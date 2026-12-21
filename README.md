@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 135 | 38 | 85 | 12 |
+| 136 | 39 | 85 | 12 |
 
 ## Activity
 
@@ -26,30 +26,30 @@
 | 2026-12-14 | 3 |
 | 2026-12-18 | 3 |
 | 2026-12-19 | 4 |
-| 2026-12-21 | 2 |
+| 2026-12-21 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 73 | 54% |
+| Array | 74 | 54% |
 | String | 41 | 30% |
-| Hash Table | 36 | 27% |
-| Sorting | 31 | 23% |
+| Hash Table | 37 | 27% |
+| Sorting | 32 | 24% |
 | Math | 24 | 18% |
 | Greedy | 22 | 16% |
+| Two Pointers | 19 | 14% |
 | Counting | 18 | 13% |
-| Two Pointers | 18 | 13% |
+| Binary Search | 14 | 10% |
 | Stack | 14 | 10% |
-| Binary Search | 13 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 68 |
+| [Array](Topics/array/) | 69 |
 | [Backtracking](Topics/backtracking/) | 6 |
-| [Binary Search](Topics/binary-search/) | 14 |
+| [Binary Search](Topics/binary-search/) | 15 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 6 |
@@ -70,7 +70,7 @@
 | [Game Theory](Topics/game-theory/) | 5 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 20 |
-| [Hash Table](Topics/hash-table/) | 35 |
+| [Hash Table](Topics/hash-table/) | 36 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Linked List](Topics/linked-list/) | 10 |
@@ -92,12 +92,12 @@
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 26 |
+| [Sorting](Topics/sorting/) | 27 |
 | [Stack](Topics/stack/) | 13 |
 | [String](Topics/string/) | 34 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 14 |
+| [Two Pointers](Topics/two-pointers/) | 15 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 2 |
 <!---LeetHub Summary End-->
