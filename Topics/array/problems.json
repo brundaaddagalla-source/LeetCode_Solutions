@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:46:26.167Z",
+  "updatedAt": "2026-12-21T05:51:14.481Z",
   "problems": [
     {
       "frontendId": "14",
@@ -584,6 +584,26 @@
           "path": "0525-contiguous-array/0525-contiguous-array.py",
           "sha": "a64af386bb29fe45b739f73aab4f3126f51de20b",
           "lastSyncedAt": "2026-08-13T04:01:52.938Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "0561-array-partition/",
+      "readmePath": "0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0561-array-partition.py",
+          "path": "0561-array-partition/0561-array-partition.py",
+          "sha": "a3b7042f73c2d0074591859b67c60706c3b70dcd",
+          "lastSyncedAt": "2026-12-21T05:51:14.481Z"
         }
       ]
     },
