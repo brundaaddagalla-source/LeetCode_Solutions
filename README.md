@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 138 | 41 | 85 | 12 |
+| 139 | 42 | 85 | 12 |
 
 ## Activity
 
@@ -26,16 +26,16 @@
 | 2026-12-14 | 3 |
 | 2026-12-18 | 3 |
 | 2026-12-19 | 4 |
-| 2026-12-21 | 5 |
+| 2026-12-21 | 6 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 76 | 55% |
-| String | 41 | 30% |
+| Array | 77 | 55% |
+| String | 41 | 29% |
 | Hash Table | 37 | 27% |
-| Sorting | 34 | 25% |
+| Sorting | 35 | 25% |
 | Greedy | 24 | 17% |
 | Math | 24 | 17% |
 | Two Pointers | 20 | 14% |
@@ -47,18 +47,18 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 71 |
+| [Array](Topics/array/) | 72 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Search](Topics/binary-search/) | 15 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 6 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 3 |
-| [Bubble Sort](Topics/bubble-sort/) | 1 |
+| [Bubble Sort](Topics/bubble-sort/) | 2 |
 | [Bucket Sort](Topics/bucket-sort/) | 3 |
 | [Combinatorics](Topics/combinatorics/) | 2 |
 | [Counting](Topics/counting/) | 17 |
-| [Counting Sort](Topics/counting-sort/) | 4 |
+| [Counting Sort](Topics/counting-sort/) | 5 |
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Design](Topics/design/) | 3 |
@@ -92,7 +92,7 @@
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 29 |
+| [Sorting](Topics/sorting/) | 30 |
 | [Stack](Topics/stack/) | 13 |
 | [String](Topics/string/) | 34 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
