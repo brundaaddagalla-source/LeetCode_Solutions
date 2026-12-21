@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 139 | 42 | 85 | 12 |
+| 140 | 43 | 85 | 12 |
 
 ## Activity
 
@@ -26,16 +26,16 @@
 | 2026-12-14 | 3 |
 | 2026-12-18 | 3 |
 | 2026-12-19 | 4 |
-| 2026-12-21 | 6 |
+| 2026-12-21 | 7 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 77 | 55% |
+| Array | 78 | 56% |
 | String | 41 | 29% |
-| Hash Table | 37 | 27% |
-| Sorting | 35 | 25% |
+| Hash Table | 38 | 27% |
+| Sorting | 36 | 26% |
 | Greedy | 24 | 17% |
 | Math | 24 | 17% |
 | Two Pointers | 20 | 14% |
@@ -47,7 +47,7 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 72 |
+| [Array](Topics/array/) | 73 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Search](Topics/binary-search/) | 15 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -70,7 +70,7 @@
 | [Game Theory](Topics/game-theory/) | 5 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 22 |
-| [Hash Table](Topics/hash-table/) | 36 |
+| [Hash Table](Topics/hash-table/) | 37 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Linked List](Topics/linked-list/) | 10 |
@@ -92,7 +92,7 @@
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 30 |
+| [Sorting](Topics/sorting/) | 31 |
 | [Stack](Topics/stack/) | 13 |
 | [String](Topics/string/) | 34 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
