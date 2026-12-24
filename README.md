@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 141 | 44 | 85 | 12 |
+| 142 | 44 | 86 | 12 |
 
 ## Activity
 
@@ -26,20 +26,20 @@
 | 2026-12-18 | 3 |
 | 2026-12-19 | 4 |
 | 2026-12-21 | 7 |
-| 2026-12-24 | 1 |
+| 2026-12-24 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 79 | 56% |
+| Array | 80 | 56% |
 | String | 41 | 29% |
-| Hash Table | 39 | 28% |
-| Sorting | 37 | 26% |
-| Greedy | 24 | 17% |
+| Hash Table | 40 | 28% |
+| Sorting | 38 | 27% |
+| Greedy | 25 | 18% |
 | Math | 24 | 17% |
 | Two Pointers | 20 | 14% |
-| Counting | 18 | 13% |
+| Counting | 19 | 13% |
 | Binary Search | 14 | 10% |
 | Stack | 14 | 10% |
 
@@ -47,7 +47,7 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 74 |
+| [Array](Topics/array/) | 75 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Search](Topics/binary-search/) | 15 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -57,7 +57,7 @@
 | [Bubble Sort](Topics/bubble-sort/) | 3 |
 | [Bucket Sort](Topics/bucket-sort/) | 3 |
 | [Combinatorics](Topics/combinatorics/) | 2 |
-| [Counting](Topics/counting/) | 17 |
+| [Counting](Topics/counting/) | 18 |
 | [Counting Sort](Topics/counting-sort/) | 6 |
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
@@ -69,8 +69,8 @@
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Game Theory](Topics/game-theory/) | 5 |
 | [Graph Theory](Topics/graph/) | 1 |
-| [Greedy](Topics/greedy/) | 22 |
-| [Hash Table](Topics/hash-table/) | 38 |
+| [Greedy](Topics/greedy/) | 23 |
+| [Hash Table](Topics/hash-table/) | 39 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Linked List](Topics/linked-list/) | 10 |
@@ -92,7 +92,7 @@
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 32 |
+| [Sorting](Topics/sorting/) | 33 |
 | [Stack](Topics/stack/) | 13 |
 | [String](Topics/string/) | 34 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
