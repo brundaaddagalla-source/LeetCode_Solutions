@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T03:07:29.127Z",
+  "updatedAt": "2026-12-24T03:21:34.857Z",
   "problems": [
     {
       "frontendId": "14",
@@ -1144,6 +1144,26 @@
           "path": "1470-shuffle-the-array/1470-shuffle-the-array.py",
           "sha": "32e5e118f46ad85b13842f74fa509a2e18712006",
           "lastSyncedAt": "2026-07-27T06:47:31.344Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1481",
+      "title": "Least Number of Unique Integers after K Removals",
+      "slug": "least-number-of-unique-integers-after-k-removals",
+      "problemName": "1481-least-number-of-unique-integers-after-k-removals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals/",
+      "folderPath": "1481-least-number-of-unique-integers-after-k-removals/",
+      "readmePath": "1481-least-number-of-unique-integers-after-k-removals/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1481-least-number-of-unique-integers-after-k-removals.py",
+          "path": "1481-least-number-of-unique-integers-after-k-removals/1481-least-number-of-unique-integers-after-k-removals.py",
+          "sha": "a67a1889f3d386a669eb93db6d7c2151a107df54",
+          "lastSyncedAt": "2026-12-24T03:21:34.857Z"
         }
       ]
     },
