@@ -5,7 +5,7 @@
     "name": "Counting Sort",
     "tagId": "61072"
   },
-  "updatedAt": "2026-12-21T05:54:20.675Z",
+  "updatedAt": "2026-12-24T03:07:29.127Z",
   "problems": [
     {
       "frontendId": "561",
@@ -64,6 +64,26 @@
           "path": "1051-height-checker/1051-height-checker.py",
           "sha": "ec46570c15081a0d29377557c5540760b27c161f",
           "lastSyncedAt": "2026-12-21T05:54:20.675Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1122",
+      "title": "Relative Sort Array",
+      "slug": "relative-sort-array",
+      "problemName": "1122-relative-sort-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/relative-sort-array/",
+      "folderPath": "1122-relative-sort-array/",
+      "readmePath": "1122-relative-sort-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1122-relative-sort-array.py",
+          "path": "1122-relative-sort-array/1122-relative-sort-array.py",
+          "sha": "989f01b0bf930caad6473096fbda2e6f6d2a380c",
+          "lastSyncedAt": "2026-12-24T03:07:29.127Z"
         }
       ]
     },
