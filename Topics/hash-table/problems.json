@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T05:58:04.458Z",
+  "updatedAt": "2026-12-24T03:07:29.127Z",
   "problems": [
     {
       "frontendId": "138",
@@ -484,6 +484,26 @@
           "path": "0923-3sum-with-multiplicity/0923-3sum-with-multiplicity.py",
           "sha": "789610662fc5d4e289878ec0fb78173ec5b62da4",
           "lastSyncedAt": "2026-10-09T12:56:10.835Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1122",
+      "title": "Relative Sort Array",
+      "slug": "relative-sort-array",
+      "problemName": "1122-relative-sort-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/relative-sort-array/",
+      "folderPath": "1122-relative-sort-array/",
+      "readmePath": "1122-relative-sort-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1122-relative-sort-array.py",
+          "path": "1122-relative-sort-array/1122-relative-sort-array.py",
+          "sha": "989f01b0bf930caad6473096fbda2e6f6d2a380c",
+          "lastSyncedAt": "2026-12-24T03:07:29.127Z"
         }
       ]
     },
