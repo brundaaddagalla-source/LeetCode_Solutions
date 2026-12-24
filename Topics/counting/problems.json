@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-10-09T12:56:10.835Z",
+  "updatedAt": "2026-12-24T03:21:34.857Z",
   "problems": [
     {
       "frontendId": "299",
@@ -244,6 +244,26 @@
           "path": "1189-maximum-number-of-balloons/1189-maximum-number-of-balloons.py",
           "sha": "27ee39e12ad005441cfd449e934e2778a3c80ebe",
           "lastSyncedAt": "2026-06-22T07:31:28.849Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1481",
+      "title": "Least Number of Unique Integers after K Removals",
+      "slug": "least-number-of-unique-integers-after-k-removals",
+      "problemName": "1481-least-number-of-unique-integers-after-k-removals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals/",
+      "folderPath": "1481-least-number-of-unique-integers-after-k-removals/",
+      "readmePath": "1481-least-number-of-unique-integers-after-k-removals/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1481-least-number-of-unique-integers-after-k-removals.py",
+          "path": "1481-least-number-of-unique-integers-after-k-removals/1481-least-number-of-unique-integers-after-k-removals.py",
+          "sha": "a67a1889f3d386a669eb93db6d7c2151a107df54",
+          "lastSyncedAt": "2026-12-24T03:21:34.857Z"
         }
       ]
     },
