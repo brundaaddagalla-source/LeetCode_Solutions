@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 142 | 44 | 86 | 12 |
+| 144 | 46 | 86 | 12 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 9 days | 46 |
+| 1 days | 9 days | 47 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-21 | 1 |
 | 2026-08-24 | 1 |
 | 2026-08-25 | 1 |
 | 2026-10-05 | 2 |
@@ -27,16 +26,17 @@
 | 2026-12-19 | 4 |
 | 2026-12-21 | 7 |
 | 2026-12-24 | 2 |
+| 2026-12-26 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 80 | 56% |
-| String | 41 | 29% |
-| Hash Table | 40 | 28% |
-| Sorting | 38 | 27% |
-| Greedy | 25 | 18% |
+| Array | 81 | 56% |
+| Hash Table | 41 | 28% |
+| String | 41 | 28% |
+| Sorting | 39 | 27% |
+| Greedy | 25 | 17% |
 | Math | 24 | 17% |
 | Two Pointers | 20 | 14% |
 | Counting | 19 | 13% |
@@ -47,7 +47,7 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 75 |
+| [Array](Topics/array/) | 76 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Search](Topics/binary-search/) | 15 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -70,10 +70,10 @@
 | [Game Theory](Topics/game-theory/) | 5 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 23 |
-| [Hash Table](Topics/hash-table/) | 39 |
+| [Hash Table](Topics/hash-table/) | 40 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
-| [Linked List](Topics/linked-list/) | 10 |
+| [Linked List](Topics/linked-list/) | 11 |
 | [Math](Topics/math/) | 26 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
@@ -88,11 +88,11 @@
 | [Prefix Sum](Topics/prefix-sum/) | 8 |
 | [Quicksort](Topics/quicksort/) | 3 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
-| [Recursion](Topics/recursion/) | 2 |
+| [Recursion](Topics/recursion/) | 3 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
-| [Simulation](Topics/simulation/) | 4 |
+| [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
-| [Sorting](Topics/sorting/) | 33 |
+| [Sorting](Topics/sorting/) | 34 |
 | [Stack](Topics/stack/) | 13 |
 | [String](Topics/string/) | 34 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
