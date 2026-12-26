@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "simulation",
-    "name": "Simulation"
+    "name": "Simulation",
+    "tagId": "61055"
   },
-  "updatedAt": "2026-08-20T05:35:09.600Z",
+  "updatedAt": "2026-12-26T05:13:55.943Z",
   "problems": [
     {
       "frontendId": "68",
@@ -83,6 +84,26 @@
           "path": "3069-distribute-elements-into-two-arrays-i/3069-distribute-elements-into-two-arrays-i.py",
           "sha": "950bb587064ee8fa6eefc9b7c1c5a1764eb82cf3",
           "lastSyncedAt": "2026-08-20T05:35:09.600Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "3842-toggle-light-bulbs/",
+      "readmePath": "3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3842-toggle-light-bulbs.py",
+          "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.py",
+          "sha": "f0456a575eb5aef0685d4891788047cdcf8cfedc",
+          "lastSyncedAt": "2026-12-26T05:13:55.943Z"
         }
       ]
     }
