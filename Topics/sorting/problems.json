@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-24T03:21:34.857Z",
+  "updatedAt": "2026-12-26T05:13:55.943Z",
   "problems": [
     {
       "frontendId": "75",
@@ -664,6 +664,26 @@
           "path": "3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.py",
           "sha": "fd4118b463452a6e4ed897ebb4cb309714ad78ce",
           "lastSyncedAt": "2026-12-12T05:00:46.416Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "3842-toggle-light-bulbs/",
+      "readmePath": "3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3842-toggle-light-bulbs.py",
+          "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.py",
+          "sha": "f0456a575eb5aef0685d4891788047cdcf8cfedc",
+          "lastSyncedAt": "2026-12-26T05:13:55.943Z"
         }
       ]
     }
