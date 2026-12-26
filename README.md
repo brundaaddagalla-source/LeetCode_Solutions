@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 144 | 46 | 86 | 12 |
+| 145 | 47 | 86 | 12 |
 
 ## Activity
 
@@ -26,7 +26,7 @@
 | 2026-12-19 | 4 |
 | 2026-12-21 | 7 |
 | 2026-12-24 | 2 |
-| 2026-12-26 | 2 |
+| 2026-12-26 | 3 |
 
 ## Top Tags
 
@@ -73,7 +73,7 @@
 | [Hash Table](Topics/hash-table/) | 40 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
-| [Linked List](Topics/linked-list/) | 11 |
+| [Linked List](Topics/linked-list/) | 12 |
 | [Math](Topics/math/) | 26 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
@@ -88,7 +88,7 @@
 | [Prefix Sum](Topics/prefix-sum/) | 8 |
 | [Quicksort](Topics/quicksort/) | 3 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
-| [Recursion](Topics/recursion/) | 3 |
+| [Recursion](Topics/recursion/) | 4 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 8 |
